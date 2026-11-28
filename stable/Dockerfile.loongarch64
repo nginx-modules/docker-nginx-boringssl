@@ -12,7 +12,7 @@
 # so an nginx / module / patch bump never rebuilds BoringSSL.
 # -----------------------------------------------------------------------------
 
-ARG NGINX_VERSION=1.30.7
+ARG NGINX_VERSION=1.30.8
 ARG BORINGSSL_TAG=0.20261105.0
 
 # -----------------------------------------------------------------------------
